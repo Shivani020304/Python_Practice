@@ -25,4 +25,4 @@ print(s1-s2)
 
 print({2,7}.issubset(s1))          #issubset
 
-print(s1.issuperset(s2))
+print(s1.issuperset(s2))      #issuperset(s1 ke andr s2 ke sare elements h ya nhi )
