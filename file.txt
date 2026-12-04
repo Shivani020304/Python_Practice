@@ -1,0 +1,10 @@
+text = "this is the file for performing actions to understand input output operation.
+
+st = "this is for write action"
+
+a = "a for apple"
+b = "b for boll"
+c = "c for cat "
+d = "d for dog"
+e = "E for elephant"
+Hey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operationHey! this is for append operation
