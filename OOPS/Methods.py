@@ -17,7 +17,7 @@ methods         methods
 #  Static methods :  jab hume self ka use kre bina methods banana ho tb hum static methods ka use krte h  
 
  
-class Student():
+class Student():    #class
     
     
     @staticmethod         #decurator: decurator ke use se hi static method banti h 
