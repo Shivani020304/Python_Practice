@@ -57,3 +57,4 @@
 # print(a.name,a.m1,a.m2,a.m3)
 # a.Average()
 
+#hello
