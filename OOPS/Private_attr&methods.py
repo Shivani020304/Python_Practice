@@ -36,16 +36,16 @@
 
 
 
-class Person():
+# class Person():
     
-    def __hello(self):     #private method (__)
-        print("Hello")
+#     def __hello(self):     #private method (__)
+#         print("Hello")
     
-    def Welcome (self):
-        self.__hello()
+#     def Welcome (self):
+#         self.__hello()
 
-p1 = Person()
-p1.Welcome()
+# p1 = Person()
+# p1.Welcome()
 
 
 
