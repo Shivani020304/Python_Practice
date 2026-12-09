@@ -9,7 +9,7 @@ print(marks["abhi"],type(marks))
 
 print(marks)
 
-     # Methods
+    #  Methods
                          
 print(marks.items())     #items
 print(marks.keys())       #keys
