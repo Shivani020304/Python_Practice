@@ -43,14 +43,14 @@ import math
 
 
 
-class Order:
-    def __init__(self,item,price):
-        self.item  = item
-        self.price = price
+# class Order:
+#     def __init__(self,item,price):
+#         self.item  = item
+#         self.price = price
         
-    def __gt__(o1,o2):
-        return o1.price > o2.price     
+#     def __gt__(o1,o2):
+#         return o1.price > o2.price     
         
-o1 = Order("chips",35)
-o2 = Order("dairy Milk",100)
-print(o1 < o2)
+# o1 = Order("chips",35)
+# o2 = Order("dairy Milk",100)
+# print(o1 < o2)
