@@ -56,29 +56,29 @@
 # print(M2.brand,M2.model,M2.price)
 
 
-class BankAccount():
+# class BankAccount():
     
-    def __init__(self,name,balance):
-        self.name = name
-        self.balance = balance
+#     def __init__(self,name,balance):
+#         self.name = name
+#         self.balance = balance
         
-    def deposit(self,amount):
-        self.balance = self.balance+amount
-        print("After Deposit:",self.balance)
+#     def deposit(self,amount):
+#         self.balance = self.balance+amount
+#         print("After Deposit:",self.balance)
         
-    def withdrawal(self,amount):
-        if self.balance>=amount:
-            self.balance = self.balance - amount
-            print("After Withdrawal:",self.balance)
+#     def withdrawal(self,amount):
+#         if self.balance>=amount:
+#             self.balance = self.balance - amount
+#             print("After Withdrawal:",self.balance)
 
-        else:
-            print("insufficient balance For withdrawal !")
+#         else:
+#             print("insufficient balance For withdrawal !")
         
-user1 = BankAccount("Rahul",5000)
-print("Account Holder:",user1.name)
-print("Initial Balance:",user1.balance)
+# user1 = BankAccount("Rahul",5000)
+# print("Account Holder:",user1.name)
+# print("Initial Balance:",user1.balance)
 
-user1.withdrawal(2000)
-user1.withdrawal(7000)
-user1.deposit(1000)
-user1.withdrawal(1000)
+# user1.withdrawal(2000)
+# user1.withdrawal(7000)
+# user1.deposit(1000)
+# user1.withdrawal(1000)
